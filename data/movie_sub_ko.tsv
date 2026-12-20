@@ -1,0 +1,52 @@
+# 스위치 1편 동영상 자막(12-20) — 엑스박스 1편 data/movie_ko.tsv 번역을 스위치 자막 파일 구간(<BLANK> 뺀 차례)에 맞춤
+# 영상	차례	KO	(원문 참고)
+02	1	당신은 이길 수 없어요, 레반!	You cannot win, Revan!
+09	1	이곳엔 다크 사이드가 강해. 그 힘이 느껴져!	The dark side is strong in this place - I can feel its power!
+09	2	이래도 괜찮을까? 고대 제다이들이 이 아치 길을 봉인했어.	Is this wise? The ancient Jedi sealed this archway.
+09	3	이 문을 넘어가면 다시는 돌아갈 수 없어.	If we pass beyond this door, we can never go back.
+09	4	기사단은 분명 우리를 추방할 거야.	The Order will surely banish us.
+09	5	스타 포지의 비밀이 그렇게 가치 있는 걸까?	Are the secrets of the Star Forge so valuable?
+09	6	그 힘이 정말 이런 위험을 감수할 만할까?	Can its power truly be worth the risk?
+31a	1	제다이는 포로를 죽이지 않아요.	The Jedi do not believe in killing their prisoners.
+31a	2	죄가 무엇이든 처형당해 마땅한 사람은 없어요.	No one deserves execution, no matter what their crimes.
+31a	3	평의회는 보통 성인을 수련생으로 받아들이지 않소. 하지만 이번은 특별한 경우요.	The Council would not normally accept an adult for training, but this is a special case.
+31a	4	포스가 정신에 끔찍한 짓을 할 수 있다고들 하지.	They say the Force can do terrible things to a mind:
+31a	5	기억을 지우고 정체성 자체를 파괴할 수도 있다고!	it can wipe away your memories and destroy your very identity!
+31a	6	타투인	Tatooine
+31a	7	카쉬크	Kashyyyk
+31a	8	마나안	Manaan
+31a	9	코리반	Korriban
+31a	10	레반은 이 세계들을 하나하나 찾아다니며 스타 포지의 숨겨진 위치를 밝혀 줄 단서를 찾았던 거예요.	Revan visited each of these worlds searching for clues to reveal the hidden location of the Star Forge.
+31a	11	다크 사이드의 유혹은 거부하기 어렵소.	The lure of the dark side is difficult to resist.
+31a	12	스타 포지를 찾는 이 여정이 자네를 너무나 익숙한 길로 이끌지 모른다는 것이 두렵소.	I fear this quest to find the Star Forge could lead you down an all too familiar path.
+31a	13	적을 자기편으로 돌리는 것보다 더 큰 무기가 어디 있겠어요?	What greater weapon is there than to turn an enemy to your cause?
+31a	14	적의 지식을 그들에게 맞서 쓰는 것보다요?	To use their own knowledge against them?
+50	1	그린 편대 돌파! 적 전열을 뚫었다!	Green squadron's through! We've broken their lines!
+50	2	바스틸라가 더는 우리에게 전투 명상을 쓰지 않습니다.	Bastila is no longer using her Battle Meditation against us.
+50	3	전세가 역전됐다!	The tide has turned!
+50	4	레드 편대, 돌파구로 진입하라!	Red squadron - into the breach!
+50	5	주력함들은 그 위치를 지원하라!	Capitol ships - reinforce their position!
+50	6	시스 함대가 혼란에 빠졌다! 지금이 기회다. 가진 화력을 모두 스타 포지에 퍼부어라!	The Sith fleet is in disarray! Now's our chance - hit that Star Forge with everything we've got!
+56b	1	카스, 해냈군!	Carth - you made it!
+56b	2	저희를 빼고 승리 축하연을 시작하시게 둘 순 없죠, 제독님!	We couldn't let you start the victory party without us, Admiral!
+56b	3	호위대를 보내 자네들을 맞이하겠네. 고향에 돌아가면 영웅 대접을 받게 될 걸세!	I'm sending an honor guard to escort you in. You'll be getting a hero's welcome when we get home!
+01a	1	오래전 멀고 먼 은하계에....	(크롤 — 시각은 일본어 01a.bik.jpsub.txt 틀)
+01a	2	스타워즈	STAR WARS
+01a	3	구공화국의 기사단	KNIGHTS OF THE OLD REPUBLIC
+01a	4	은하 제국이 일어서기 사천 년 전,	
+01a	5	공화국은 붕괴 직전에 놓여 있다.	
+01a	6	암흑 군주 레반의 마지막 남은 제자	
+01a	7	다스 말락이 무적의 시스 함대를	
+01a	8	방심한 은하계에 풀어놓았다.	
+01a	9	모든 저항을 짓밟은	
+01a	10	말락의 정복 전쟁으로	
+01a	11	제다이 기사단은 뿔뿔이 흩어져	
+01a	12	위태로워졌다.	
+01a	13	수많은 기사가 전투에서 쓰러졌고,	
+01a	14	그보다 더 많은 기사가 새로운	
+01a	15	시스 마스터에게 충성을 맹세했다.	
+01a	16	아우터 림의 행성 타리스 상공에서	
+01a	17	제다이 전투 함대가	
+01a	18	다스 말락의 군대와 맞붙어	
+01a	19	시스의 은하 지배를 막기 위해	
+01a	20	필사적으로 싸우고 있다....	
