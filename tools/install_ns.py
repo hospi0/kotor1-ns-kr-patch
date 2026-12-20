@@ -13,6 +13,10 @@ for sub in ('', 'Textures', 'xbox_gui'):
     if not os.path.isdir(d): continue
     for f in os.listdir(d):
         if f.lower().endswith(('.tpc', '.txi', '.gui')): pairs.append((os.path.join(d, f), os.path.join(M, 'romfs', 'override', sub, f)))
+md = os.path.join(B, 'romfs', 'movies')   # 12-20 동영상 자막 파일(build_movsub_ns.py)
+if os.path.isdir(md):
+    for f in os.listdir(md):
+        if f.endswith('sub.txt'): pairs.append((os.path.join(md, f), os.path.join(M, 'romfs', 'movies', f)))
 h = lambda p: hashlib.md5(open(p, 'rb').read()).hexdigest()
 bad = []
 for s, t in pairs:

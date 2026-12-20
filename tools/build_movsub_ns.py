@@ -1,14 +1,14 @@
 # -*- coding: utf-8 -*-
-r"""스위치 1편 동영상 자막(선택 묶음, 12-20) — 엔진이 movies/<영상>.bik.<언어>sub.txt 를 읽어 화면에 띄움(동영상은 그대로)
+r"""스위치 1편 동영상 자막(12-20, 하스피 «가벼우니까 본 패치에 통합») — 엔진이 movies/<영상>.bik.<언어>sub.txt 를 읽어 화면에 띄움(동영상은 그대로)
   · 틀 = 원본 ensub.txt(01a 크롤은 ensub 가 없어 jpsub 틀) · <BLANK> 아닌 구간 차례대로 data/movie_sub_ko.tsv 의 KO 로 바꿈
-  · 출력 = work/build_mov/romfs/movies/*.bik.ensub.txt (UTF-8 BOM 없음·CRLF, 원본 jpsub 와 같은 꼴)
+  · 출력 = work/build/romfs/movies/*.bik.ensub.txt (install_ns·make_dist_ns 가 함께 넣음) (UTF-8 BOM 없음·CRLF, 원본 jpsub 와 같은 꼴)
   · 검사 = 구간 수 = 번역 수 · 글자가 본편 글꼴 글자 모음 안 · 남은 영문 0
-  python tools/build_movsub_ns.py [--install]   (--install = 에덴 모드 폴더 Korean_Movies, 본 패치 Korean 과 따로 켜고 끔)"""
+  python tools/build_movsub_ns.py [--install]   (--install = 에덴 모드 폴더 Korean)"""
 import hashlib, os, re, shutil, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = r'E:\kotor1ns\upd\romfs\movies'
-OUT = os.path.join(ROOT, 'work', 'build_mov', 'romfs', 'movies')
-M = os.path.join(os.environ['APPDATA'], 'eden', 'load', '0100854015868000', 'Korean_Movies')
+OUT = os.path.join(ROOT, 'work', 'build', 'romfs', 'movies')
+M = os.path.join(os.environ['APPDATA'], 'eden', 'load', '0100854015868000', 'Korean')
 sys.path.insert(0, os.path.join(ROOT, 'tools'))
 from mkfont_ns import charset
 
