@@ -228,6 +228,17 @@ def btn_text(s):
     return s
 
 
+# 12-21 하스피(스위치 1편 «<A>을 눌러» → «A를»): A·B·X·Y 단추 토큰은 받침 없는 글자(에이·비·엑스·와이) → 뒤 조사를 받침 없는 꼴로
+#  (번역 표뿐 아니라 보충·전용 번역까지 다 거치도록 대사 파일을 만드는 마지막 자리에서) · whbutton·blbutton 은 기종마다 그림이 달라 그대로
+BTN_JOSA_K = [('을(를)', '를'), ('을', '를'), ('은', '는'), ('이', '가'), ('과', '와'), ('으로', '로'), ('이나', '나'), ('이라', '라')]
+
+
+def button_josa(t):
+    for a, b in BTN_JOSA_K:
+        t = re.sub(r'(<[abxy]button>)' + re.escape(a) + (r'(?![가-힣])' if a in ('을', '은', '이', '과') else ''), r'\1' + b, t)
+    return t
+
+
 def unesc(s): return re.sub(r'\\(.)', lambda m: {'n': '\n', 't': '\t', '\\': '\\'}.get(m.group(1), '\\' + m.group(1)), s)
 
 
@@ -271,7 +282,7 @@ def build_tlk():
             elif s.decode('utf-8', 'replace').strip() in k2en: t = k2en[s.decode('utf-8', 'replace').strip()]; cnt['2편'] += 1
         if t is not None:
             # 12-20: <plbutton>·<mibutton> 단추 그림은 글꼴 0x1A·0x1B 칸에 있음 — 글자로 바꾸지 않음(btn_text 안 씀)
-            t = josa(unesc(t)); cnt['토큰 뒤 조사 표식'] += len(re.findall('[\ue000-\ue003]', t))
+            t = josa(unesc(button_josa(t))); cnt['토큰 뒤 조사 표식'] += len(re.findall('[\ue000-\ue003]', t))
             s = t.encode('utf-8')
         struct.pack_into('<II', ents, 40 * i + 28, len(pool), len(s)); pool += s
     # 12-20 1편: GUI 직접 글(STRREF −1 인 TEXT) 번역 = 1편 엑박 G 줄 → tlk 끝 새 번호(n+k), build_gui_ns 가 GUI 의 STRREF 를 이 번호로

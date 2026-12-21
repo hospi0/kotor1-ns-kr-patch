@@ -14,7 +14,9 @@ OUT = os.path.join(ROOT, 'work', 'build', 'romfs', 'override')
 # 12-20 08:04 실기: 답 목록 LB_REPLIES 높이 57(19×3줄) → 두 줄 선택지가 있으면 줄 단위로 밀려 선택 엉킴(훅 C 무관 확인)
 #  → 5줄(95) · 스크롤바 같이 · 패널 66→101(378+101=479, 화면 480 안쪽)
 # 12-20 1편 스위치: 실행 파일이 override/xbox_gui/ 의 GUI 를 씀(bif 의 dialog 는 PC판 5줄짜리) — 2편과 같은 답 목록 3줄 → 5줄
-EDITS = {'xbox_gui/dialog.gui': {('LB_REPLIES', 'HEIGHT'): (57, 95), ('SCROLLBAR', 'HEIGHT'): (57, 95), ('TGuiPanel', 'HEIGHT'): (66, 101)}}
+EDITS = {'xbox_gui/dialog.gui': {('LB_REPLIES', 'HEIGHT'): (57, 95), ('SCROLLBAR', 'HEIGHT'): (57, 95), ('TGuiPanel', 'HEIGHT'): (66, 101)},
+# 12-21 하스피 제보(스위치 스샷) «A 버튼과 글자 사이가 너무 넓다»: 카메라 화면 LBL_RETURN(110~562) 가운데 정렬(18) → 왼쪽(17)·단추(78~110) 바로 옆 114 — 엑박 1편 19차와 같음
+         'xbox_gui/computercamera.gui': {('LBL_RETURN', 'LEFT'): (110, 114), ('LBL_RETURN', 'WIDTH'): (452, 448), ('LBL_RETURN', 'ALIGNMENT'): (18, 17)}}
 
 
 def patch(d, edits):
@@ -36,7 +38,7 @@ def patch(d, edits):
         for fi in fl:
             t, l, v = get(fi)
             if t == 14:
-                if labels[l] == 'EXTENT':
+                if labels[l] in ('EXTENT', 'TEXT'):                 # 12-21: TEXT 안 ALIGNMENT 도
                     for fj in fields(v):
                         t2, l2, v2 = get(fj)
                         key = (mytag, labels[l2])
